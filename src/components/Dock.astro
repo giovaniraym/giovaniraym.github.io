@@ -5,6 +5,7 @@ import { profile } from '../data/profile';
 const work = [
   { label: 'Retalio', icon: 'retalio', href: '#retalio' },
   { label: 'uSafety', icon: 'usafety', href: '#usafety' },
+  { label: 'Brechas México', icon: 'brechas-mexico', href: '#brechas-mexico' },
   { label: 'Hilton Monterrey', icon: 'hilton-mty', href: '#hilton-mty' },
   { label: 'Hilton Cancún', icon: 'hilton-cancun', href: '#hilton-cancun' },
   { label: 'Lisar', icon: 'lisar', href: '#lisar', inset: true },
@@ -76,7 +77,7 @@ const social = [
   .group { display: flex; gap: 6px; }
   .divider { flex: none; width: 1px; height: 32px; margin: 0 4px; background: var(--line); }
   @media (orientation: landscape) and (min-width: 641px) and (max-width: 1180px) and (max-height: 820px) {
-    .dock { --tile: clamp(28px, calc((46vw - 112px) / 8), 44px); gap: 5px; padding: 5px; border-radius: calc(var(--tile) / 4 + 5px); }
+    .dock { --tile: clamp(28px, calc((46vw - 117px) / 9), 44px); gap: 5px; padding: 5px; border-radius: calc(var(--tile) / 4 + 5px); }
     .group { gap: 5px; }
     .divider { height: calc(var(--tile) * 0.7); margin: 0 2px; }
   }

@@ -17,7 +17,8 @@ export type Role = {
 
 export type Company = {
   name: string;
-  icon: 'retalio' | 'usafety' | 'hilton-cancun' | 'hilton-mty' | 'lisar';
+  icon: 'retalio' | 'usafety' | 'hilton-cancun' | 'hilton-mty' | 'lisar' | 'brechas-mexico';
+  links?: { label: string; href: string }[];
   roles: Role[];
 };
 
@@ -110,6 +111,32 @@ export const experience: Company[] = [
         bullets: [
           'Instalación y administración de la base de datos con técnico en sitio',
           'Diseño UX de la interfaz junto al diseñador',
+        ],
+      },
+    ],
+  },
+];
+
+export const projects: Company[] = [
+  {
+    name: 'Brechas México',
+    icon: 'brechas-mexico',
+    links: [
+      { label: 'brechasmexico.com', href: 'https://brechasmexico.com' },
+      { label: 'Código en GitHub', href: 'https://github.com/giovaniraym/brechasmexico' },
+    ],
+    roles: [
+      {
+        title: 'Brechas México',
+        type: 'Código abierto',
+        period: 'Dic 2026 — Actualidad',
+        location: 'México',
+        summary:
+          'Registro ciudadano de filtraciones de datos personales en México, caso por caso y con sus fuentes. Inspirado en brechas.es, de midudev.',
+        bullets: [
+          'Más de 450 casos con buscador, filtros y nivel de prueba de cada uno',
+          'Servidor MCP público para consultar el registro desde Claude, ChatGPT u otro asistente',
+          'Web en Astro, con formularios para reportar casos y pedir correcciones',
         ],
       },
     ],

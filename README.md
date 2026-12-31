@@ -35,13 +35,13 @@ npm run preview   # sirve el build localmente
 src/
 ├── assets/          # imágenes optimizadas en el build (foto y logos)
 ├── components/      # Bento, Dock, Experience, Icon, TechLogo
-├── data/profile.ts  # datos personales y experiencia
+├── data/profile.ts  # datos personales, experiencia y proyectos
 ├── data/stack.ts    # tecnologías y sus logos (SVG)
 └── pages/index.astro
 public/              # favicon, apple-touch-icon e imagen Open Graph
 ```
 
-El contenido (experiencia, enlaces y datos de contacto) se edita en `src/data/profile.ts`.
+El contenido (experiencia, proyectos, enlaces y datos de contacto) se edita en `src/data/profile.ts`.
 
 ## Despliegue
 

@@ -93,6 +93,15 @@ const tools = pile.map((p) => ({ ...p, tech: stack.find((t) => t.name === p.name
     </div>
   </div>
 
+  <a class="card project" href="#brechas-mexico">
+    <span class="project-logo"><Icon name="brechas-mexico" size={44} /></span>
+    <span class="project-text">
+      <b>Brechas México</b>
+      <small>Registro ciudadano de filtraciones de datos personales</small>
+    </span>
+    <span class="arrow">↗</span>
+  </a>
+
   <div class="card tools">
     <span class="label">Stack</span>
     <div class="pile">
@@ -167,6 +176,13 @@ const tools = pile.map((p) => ({ ...p, tech: stack.find((t) => t.name === p.name
   .m0 { left: 6%; top: calc(32 * var(--u)); rotate: -8deg; }
   .m1 { left: 32%; top: calc(6 * var(--u)); rotate: 3deg; z-index: 2; }
   .m2 { left: 58%; top: calc(34 * var(--u)); rotate: 9deg; }
+
+  .project { grid-column: span 10; display: flex; align-items: center; gap: calc(12 * var(--u)); padding: calc(14 * var(--u)); padding-right: calc(44 * var(--u)); }
+  .project-logo { flex: none; width: calc(44 * var(--u)); height: calc(44 * var(--u)); border-radius: calc(11 * var(--u)); overflow: hidden; }
+  .project-logo :global(svg) { display: block; width: 100%; height: 100%; }
+  .project-text { display: flex; flex-direction: column; gap: 2px; }
+  .project-text b { font-weight: 500; font-size: clamp(14px, calc(14 * var(--u)), 19px); }
+  .project-text small { font-size: clamp(11px, calc(11 * var(--u)), 15px); line-height: 1.4; color: var(--muted); }
 
   .pile { position: absolute; inset: calc(38 * var(--u)) calc(10 * var(--u)) calc(10 * var(--u)) calc(10 * var(--u)); }
   .chip {

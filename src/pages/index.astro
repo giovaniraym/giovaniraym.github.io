@@ -6,7 +6,7 @@ import Experience from '../components/Experience.astro';
 import Bento from '../components/Bento.astro';
 import TechLogo from '../components/TechLogo.astro';
 import avatar from '../assets/avatar.jpg';
-import { profile } from '../data/profile';
+import { experience, profile, projects } from '../data/profile';
 import { stack } from '../data/stack';
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
@@ -94,6 +94,10 @@ const ogImage = new URL('og.png', pageUrl);
               y APIs en tiempo real sobre PostgreSQL y Redis.
             </p>
             <p>
+              También creé <a href="#brechas-mexico">Brechas México</a>, un registro ciudadano y de código abierto de
+              filtraciones de datos personales, con las fuentes de cada caso.
+            </p>
+            <p>
               Mi paso por áreas de alta exigencia, como TI en hotelería, me dio habilidades sólidas de trato humano,
               resolución de conflictos y liderazgo de equipos bajo presión.
             </p>
@@ -106,7 +110,8 @@ const ogImage = new URL('og.png', pageUrl);
             </div>
           </section>
 
-          <Experience />
+          <Experience id="experiencia" title="Experiencia" items={experience} />
+          <Experience id="proyectos" title="Proyectos" items={projects} />
 
           <section class="stack-section" id="stack">
             <h2>Stack</h2>
