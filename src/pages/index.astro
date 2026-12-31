@@ -77,8 +77,9 @@ const ogImage = new URL('og.png', pageUrl);
         </aside>
 
         <div class="content">
-          <section class="about desktop" id="sobre-mi">
-            <p>Hola 👋</p>
+          <section class="about" id="sobre-mi">
+            <h2>Sobre mí</h2>
+            <p class="desktop">Hola 👋</p>
             <p>
               Soy ingeniero de software fullstack enfocado en construir soluciones automatizadas,
               escalables y mantenibles de principio a fin, para que la tecnología resuelva problemas y trabajo repetitivo.
@@ -102,8 +103,8 @@ const ogImage = new URL('og.png', pageUrl);
               gran escala. Ahí aprendí a organizar a la gente bajo presión, decidir rápido y sacar el trabajo adelante en equipo.
             </p>
 
-            <p>Conectemos</p>
-            <div class="links">
+            <p class="desktop">Conectemos</p>
+            <div class="links desktop">
               <a href={profile.github} target="_blank" rel="noopener"><Icon name="github" size={12} /> GitHub</a>
               <a href={profile.linkedin} target="_blank" rel="noopener"><Icon name="linkedin" size={12} /> LinkedIn</a>
               <a href={`mailto:${profile.email}`} data-copy={profile.email}><Icon name="mail" size={12} /> Email</a>
@@ -254,6 +255,7 @@ const ogImage = new URL('og.png', pageUrl);
   .dock-wrap { display: flex; justify-content: center; margin: 32px 0 56px; }
 
   .about { max-width: 440px; margin: 0 auto 120px; font-size: 14px; line-height: 1.6; }
+  .about h2 { display: none; margin: 0 0 20px; font-weight: 500; font-size: 26px; letter-spacing: -0.02em; }
   .about p { margin: 0 0 18px; }
   .about a { text-decoration: none; border-bottom: 1px solid #9a9a9a; }
   .about a:hover { border-color: var(--ink); }
@@ -269,6 +271,8 @@ const ogImage = new URL('og.png', pageUrl);
   @media (max-width: 640px), (orientation: portrait) and (max-width: 900px) {
     .desktop { display: none !important; }
     .mobile { display: block; padding: max(32px, env(safe-area-inset-top)) 0 64px; }
+    .about { max-width: 620px; margin-bottom: 56px; }
+    .about h2 { display: block; }
   }
 
   @media (orientation: landscape) and (min-width: 641px) and (max-width: 1180px) and (max-height: 820px) {
