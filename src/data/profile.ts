@@ -33,7 +33,7 @@ export const experience: Company[] = [
         period: 'Ago 2026 — Actualidad',
         location: 'San Pedro Garza García, N.L.',
         summary:
-          'Desarrollo de una plataforma multi-tenant escalable para automatizar la operación retail de tiendas de conveniencia y gasolineras.',
+          'Desarrollo de una plataforma multi-tenant escalable para automatizar la operación retail de tiendas de conveniencia.',
         bullets: [
           'RAG con Azure Foundry para agentes de IA integrados en el producto',
           'Sistema de backup y rollback, y pipeline DevOps CI/CD',
